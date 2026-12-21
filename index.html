@@ -1,110 +1,126 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Selim Ceylan</title>
-  <meta name="description" content="Selim Ceylan — Industrial Engineering at Bilkent, AI Research Fellow at Freya. Personal site coming soon." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
-  <style>
-    :root {
-      --bg: #0e0f12;
-      --fg: #f2efe9;
-      --muted: #8d8a85;
-      --accent: #d9a35b;
-    }
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    html, body { height: 100%; }
-    body {
-      background: var(--bg);
-      color: var(--fg);
-      font-family: "Inter", system-ui, sans-serif;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      padding: 8vh 8vw;
-      overflow: hidden;
-      position: relative;
-    }
-    body::before {
-      content: "";
-      position: absolute;
-      width: 60vmax; height: 60vmax;
-      right: -20vmax; top: -20vmax;
-      background: radial-gradient(circle, rgba(217,163,91,0.16), transparent 60%);
-      animation: drift 14s ease-in-out infinite alternate;
-      pointer-events: none;
-    }
-    @keyframes drift {
-      to { transform: translate(-6vmax, 8vmax); }
-    }
-    main { position: relative; max-width: 760px; }
-    .status {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      font-size: 13px;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--muted);
-      margin-bottom: 36px;
-    }
-    .dot {
-      width: 8px; height: 8px; border-radius: 50%;
-      background: var(--accent);
-      animation: pulse 1.8s ease-in-out infinite;
-    }
-    @keyframes pulse {
-      0%, 100% { opacity: 1; transform: scale(1); }
-      50% { opacity: 0.35; transform: scale(0.8); }
-    }
-    h1 {
-      font-family: "Fraunces", Georgia, serif;
-      font-weight: 600;
-      font-size: clamp(48px, 9vw, 104px);
-      line-height: 0.95;
-      letter-spacing: -0.02em;
-    }
-    .role {
-      margin-top: 28px;
-      font-size: clamp(16px, 2vw, 19px);
-      line-height: 1.6;
-      color: var(--muted);
-    }
-    .role strong { color: var(--fg); font-weight: 500; }
-    .line {
-      margin-top: 48px;
-      font-family: "Fraunces", Georgia, serif;
-      font-size: clamp(20px, 2.6vw, 26px);
-      line-height: 1.4;
-      max-width: 560px;
-    }
-    .line em { color: var(--accent); font-style: italic; }
-    footer {
-      position: absolute;
-      bottom: 6vh; left: 8vw;
-      font-size: 13px;
-      color: var(--muted);
-    }
-    @media (prefers-reduced-motion: reduce) {
-      body::before, .dot { animation: none; }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Selim Ceylan</title>
+<meta name="description" content="Selim Ceylan, junior Industrial Engineering student at Bilkent University. Experience, projects and writing.">
+<meta property="og:title" content="Selim Ceylan">
+<meta property="og:description" content="Junior Industrial Engineering student at Bilkent University. Projects, experience and writing.">
+<meta property="og:image" content="https://www.selimceylan.com/img/selim-portrait.jpg">
+<meta property="og:url" content="https://www.selimceylan.com/">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
-  <main>
-    <div class="status"><span class="dot"></span>Under construction</div>
-    <h1>Selim<br />Ceylan</h1>
-    <p class="role">
-      <strong>Industrial Engineering</strong> at Bilkent University<br />
-      <strong>AI Research Fellow</strong> at Freya (YC S25)
-    </p>
-    <p class="line">
-      Where industrial engineering meets AI. Something is <em>being built</em> here, back soon.
-    </p>
-  </main>
-  <footer>© 2026 selimceylan.com</footer>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#top">Selim Ceylan</a>
+  <nav aria-label="Main"><a href="#about">About</a><a href="#news">News</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="blog/">Blog</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<main class="wrap" id="top">
+  <div class="hero" id="about">
+    <img class="me" src="img/selim-portrait.jpg" width="640" height="760" alt="Selim Ceylan">
+    <div class="hi">
+      <h1 class="name">Selim Ceylan</h1>
+      <p class="uni">Junior Industrial Engineering Student · Bilkent University<br><span>I like networks and math.</span></p>
+      <p class="links"><a href="mailto:selim.ceylan@ug.bilkent.edu.tr">Email</a><a href="https://www.linkedin.com/in/selim-ceylan/">LinkedIn</a><a href="https://github.com/sceylan058">GitHub</a><a href="https://medium.com/@sceylan058">Medium</a></p>
+    </div>
+  </div>
+
+  <section id="news"><div class="head"><h2>News</h2></div><ul class="rows">
+    <li><time>Dec 2026</time><div>Built <a href="#" data-open="instructable">Instructable</a> with three friends in one Sunday at The Egg Club #004.</div></li>
+    <li><time>Dec 2026</time><div>Joined <b>Luron AI</b> as a fellow on the applied AI team.</div></li>
+    <li><time>Oct 2026</time><div>Published my first post on Medium, about <a href="https://medium.com/@sceylan058/paligemma2-f46f7d3b9c00">PaliGemma 2</a>.</div></li>
+    <li><time>Nov 2026</time><div>Finished <a href="#" data-open="yz50">YZ50</a>, twelve weeks of building neural networks from scratch.</div></li>
+    <li><time>Aug 2026</time><div>Became an AI Research Fellow at <b>Freya</b> (YC S25), selected from the YZ50 group.</div></li>
+  </ul></section>
+
+  <section id="experience"><div class="head"><h2>Experience</h2></div><ul class="rows">
+    <li><time>Dec 2026 to now</time><div><b>Fellow</b> <span class="at">· Luron AI</span><p>AI Development and Applied AI track. Developing, testing and improving AI agents and automations for real business problems, in a small project team.</p></div></li>
+    <li><time>Aug 2026 to now</time><div><b>AI Research Fellow</b> <span class="at">· Freya (YC S25)</span><p>Reading new papers, running experiments and writing them up in plain words.</p></div></li>
+    <li><time>Jul to Aug 2026</time><div><b>Process Automation and AI Agent Intern</b> <span class="at">· MAN Türkiye</span><p>Built an agent that compares two complex order configurations and reports the differences.</p></div></li>
+    <li><time>Jun to Jul 2026</time><div><b>Production Intern</b> <span class="at">· Velar Makine</span><p>Traced the main causes of rework on the shop floor and proposed a way to catch defects earlier.</p></div></li>
+    <li><time>Jun to Aug 2025</time><div><b>Project Development Candidate Engineer</b> <span class="at">· Akdogan.tech</span><p>Prepared the details of R&amp;D projects and wrote a TÜBİTAK TEYDEP grant application.</p></div></li>
+    <li><time>Jul to Aug 2023</time><div><b>Intern</b> <span class="at">· Kolaysoft Technology</span><p>Built three websites with no-code tools, designed to work well on every screen.</p></div></li>
+  </ul></section>
+
+  <section id="projects"><div class="head"><h2>Projects</h2></div><ul class="projects">
+    <li><button class="proj" data-open="instructable"><span class="thumb"><img src="img/instructable.jpg" alt=""></span><span><h3>Instructable<small>2026</small></h3><p>A camera coach that shows your next move, one step at a time.</p></span><span class="right"><span class="tags"><span>Hackathon</span><span>Team of 4</span></span><span class="go">Details →</span></span></button></li>
+    <li><button class="proj" data-open="builder"><span class="thumb dark">13/13</span><span><h3>Build the Builder<small>2026</small></h3><p>A program that builds a bank’s phone agent from its written rules.</p></span><span class="right"><span class="tags"><span>Operations</span><span>AI agents</span></span><span class="go">Details →</span></span></button></li>
+    <li><button class="proj" data-open="yz50"><span class="thumb"><img src="img/yz50-chart.png" alt=""></span><span><h3>YZ50<small>2026</small></h3><p>Twelve weeks of building neural networks from scratch.</p></span><span class="right"><span class="tags"><span>Learning</span><span>12 weeks</span></span><span class="go">Details →</span></span></button></li>
+    <li><button class="proj" data-open="fotomobil"><span class="thumb orange"><img src="img/fotomobil-thumb.jpg" alt=""></span><span><h3>Fotomobil<small>In progress</small></h3><p>Take a photo of a car and learn its make, model and year.</p></span><span class="right"><span class="tags"><span>Product</span><span>Solo</span></span><span class="go">Details →</span></span></button></li>
+  </ul></section>
+
+  <section id="blog"><div class="head"><h2>Blog</h2><a href="blog/">All posts →</a></div>
+    <a class="post" href="https://medium.com/@sceylan058/paligemma2-f46f7d3b9c00">
+      <img src="img/paligemma.jpg" width="1000" height="381" alt="Diagram of how PaliGemma 2 turns an image and a prompt into an answer">
+      <span><time>12 Oct 2026 · in Turkish</time><h3>PaliGemma 2</h3><p>How Google DeepMind takes a small open vision-language model and makes it good at one task at a time.</p><span class="read">Read on Medium →</span></span>
+    </a>
+  </section>
+
+  <section class="contact" id="contact"><h2>Let’s talk.</h2>
+    <div class="pills"><a class="pill" href="mailto:selim.ceylan@ug.bilkent.edu.tr">selim.ceylan@ug.bilkent.edu.tr</a><a class="pill" href="https://www.linkedin.com/in/selim-ceylan/">LinkedIn</a></div></section>
+</main>
+<footer><div class="wrap">© 2026 Selim Ceylan · Ankara</div></footer>
+
+<dialog id="instructable" aria-labelledby="t-ins"><div class="dl">
+  <button class="close" aria-label="Close">×</button>
+  <p class="meta">The Egg Club #004 · 20 December 2026</p><h3 id="t-ins">Instructable</h3>
+  <p class="lede">Point your phone camera at a task and get live, step-by-step guidance, with the next move drawn on the screen.</p>
+  <div class="media"><img src="img/instructable.jpg" alt="Instructable drawing the next fold on a sheet of paper"><img class="mirror" src="img/instructable-team.jpg" alt="Our team at The Egg Club"></div>
+  <div class="body"><h4>What it does</h4><p>We picked origami for the demo. OpenCV tracks the paper in real time and draws the next fold on top of it. Gemini checks each step, catches mistakes and explains how to undo them. There is also a mode that turns any goal into a step-by-step plan.</p>
+  <h4>What broke</h4><p>Gemini kept hitting rate limits, so we added a timeout and automatic fallback across models. Live tracking needs a WebSocket, which our host didn’t support, so it ran from a laptop.</p>
+  <h4>Team</h4><p>Yiğit Emre Demiral, Eren Dirik, Nilsu Doğancı and me.</p></div>
+  <div class="tags"><span>OpenCV</span><span>Gemini</span><span>Python</span><span>One Sunday</span></div>
+  <div class="links"><a class="pill" href="https://app.the-egg.club/projects/instructable-hu2m0">Project page</a><a class="pill" href="https://instructable.vercel.app/">Live demo</a><a class="pill" href="https://github.com/yigitemredemiral/Instructable">Code</a></div>
+</div></dialog>
+
+<dialog id="fotomobil" aria-labelledby="t-foto"><div class="dl">
+  <button class="close" aria-label="Close">×</button>
+  <p class="meta">Mobile app · in progress</p><h3 id="t-foto">Fotomobil</h3>
+  <p class="lede">Take a photo of a car, or pick one from your gallery, and see its make, model, year range, colour and chassis code.</p>
+  <div class="media one"><div class="phone"><img src="img/fotomobil.png" width="750" height="1624" alt="Fotomobil’s start screen"></div></div>
+  <div class="body"><h4>How it works</h4><p>Google Vision first searches the web for similar photos. Claude then looks at the photo together with those hints and returns the car’s details. Every scan also feeds a trend list of the most scanned cars.</p>
+  <h4>Status</h4><p>It works end to end. I haven’t released it yet and I’m finishing it now.</p></div>
+  <div class="tags"><span>React Native</span><span>Expo</span><span>Claude</span><span>Google Vision</span><span>Supabase</span></div>
+</div></dialog>
+
+<dialog id="builder" aria-labelledby="t-btb"><div class="dl">
+  <button class="close" aria-label="Close">×</button>
+  <p class="meta">Freya challenge · October 2026</p><h3 id="t-btb">Build the Builder</h3>
+  <p class="lede">A program that reads a bank’s written rules and builds a working phone agent that calls customers about late payments.</p>
+  <div class="media one"><div class="flow"><ol><li>Verify the customer</li><li>Open the account</li><li>Agree on a payment</li><li>Record the promise</li><li>Close the call</li></ol><p><b>13/13</b><span>practice customers handled<br>in the last practice runs</span></p></div></div>
+  <div class="body"><h4>How it works</h4><p>Claude reads the brief and writes the agent’s steps. My own checks then test every step against the bank’s API, try it on many dates and amounts, and send any error back to Claude to fix, before the agent is saved and published.</p>
+  <h4>What I learned</h4><p>Most failures came from small things: a date in the past, an offer repeated twice, a customer who corrects themselves mid-sentence. Each one became a check.</p></div>
+  <div class="tags"><span>Claude Agent SDK</span><span>Python</span><span>Voice agents</span></div>
+  <div class="links"><a class="pill" href="https://github.com/sceylan058/build-the-builder">Code</a></div>
+</div></dialog>
+
+<dialog id="yz50" aria-labelledby="t-yz"><div class="dl">
+  <button class="close" aria-label="Close">×</button>
+  <p class="meta">YZ50 · 12 weeks · 2026</p><h3 id="t-yz">Building neural networks from scratch</h3>
+  <p class="lede">Every week I worked through one of Andrej Karpathy’s lectures, wrote the code myself, ran my own experiments and recorded a video about it. The program took 50 of more than 1,000 applicants.</p>
+  <div class="media one"><img src="img/yz50-chart.png" width="1200" height="900" alt="My week 5 chart: the more a neuron saturates, the less gradient it passes back"></div>
+  <ol class="weeks">
+    <li><small>Week 1</small>A single neuron</li><li><small>Week 2</small>Backpropagation by hand</li><li><small>Week 3</small>A model that makes up names</li><li><small>Week 4</small>A small neural network</li><li><small>Week 5</small>Why training gets stuck</li><li><small>Week 6</small>WaveNet</li><li><small>Week 7</small>Attention</li><li><small>Week 8</small>A GPT on Turkish text</li><li><small>Week 9</small>A tokenizer</li><li><small>Week 10</small>GPT-2</li><li><small>Week 11</small>Training GPT-2 faster</li>
+  </ol>
+  <div class="links"><a class="pill" href="https://yz50.ai">About YZ50</a></div>
+</div></dialog>
+
+<script>
+{
+  const open = id => { const d = document.getElementById(id); if (d && !d.open) d.showModal(); };
+  document.addEventListener('click', e => {
+    const t = e.target.closest('[data-open]');
+    if (t) { e.preventDefault(); open(t.dataset.open); history.replaceState(null, '', '#' + t.dataset.open); return; }
+    if (e.target.closest('.close')) e.target.closest('dialog').close();
+    else if (e.target.tagName === 'DIALOG') e.target.close();
+  });
+  for (const d of document.querySelectorAll('dialog')) d.addEventListener('close', () => history.replaceState(null, '', location.pathname));
+  const h = location.hash.slice(1);
+  if (h && document.querySelector('dialog#' + CSS.escape(h))) open(h);
+}
+</script>
 </body>
 </html>
