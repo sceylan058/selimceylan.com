@@ -119,6 +119,15 @@ dialog[open]{animation:pop .18s ease-out}
 .weeks li{padding:10px 0;border-bottom:1px solid var(--line)}
 .weeks small{display:block;color:var(--soft);font-size:13.5px}
 
+.essay{max-width:680px;padding-block:clamp(40px,6vw,72px)}
+.essay .meta,.essay figcaption{color:var(--soft);font-size:14.5px}
+.essay h1{font-size:clamp(32px,5vw,52px);line-height:1.08;letter-spacing:-.035em;font-weight:700;margin-top:12px;text-wrap:balance}
+.essay figure{margin:32px 0 28px}
+.essay figure img{width:100%;border-radius:14px}
+.essay figcaption{margin-top:8px}
+.essay p:not(.meta){font-size:18px;line-height:1.6;margin-top:14px}
+.essay h2{font-size:22px;margin-top:34px;letter-spacing:-.02em}
+
 @media(max-width:760px){
   .top .wrap{height:auto;padding-block:12px;flex-direction:column;align-items:flex-start;gap:4px}
   .rows>li{grid-template-columns:1fr}
