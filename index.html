@@ -29,10 +29,11 @@
   </div>
 
   <section id="news"><div class="head"><h2>News</h2></div><ul class="rows">
+    <li><time>Dec 2026</time><div>Demoed our <a href="#" data-open="rental">House Rental System</a> database at the CS281 demo day.</div></li>
     <li><time>Dec 2026</time><div>Built <a href="#" data-open="instructable">Instructable</a> with three friends in one Sunday at The Egg Club #004.</div></li>
     <li><time>Dec 2026</time><div>Joined <b>Luron AI</b> as a fellow on the applied AI team.</div></li>
-    <li><time>Oct 2026</time><div>Published my first post on Medium, about <a href="https://medium.com/@sceylan058/paligemma2-f46f7d3b9c00">PaliGemma 2</a>.</div></li>
     <li><time>Nov 2026</time><div>Finished <a href="#" data-open="yz50">YZ50</a>, twelve weeks of building neural networks from scratch.</div></li>
+    <li><time>Oct 2026</time><div>Published my first post on Medium, about <a href="https://medium.com/@sceylan058/paligemma2-f46f7d3b9c00">PaliGemma 2</a>.</div></li>
     <li><time>Aug 2026</time><div>Became an AI Research Fellow at <b>Freya</b> (YC S25), selected from the YZ50 group.</div></li>
   </ul></section>
 
@@ -47,6 +48,7 @@
 
   <section id="projects"><div class="head"><h2>Projects</h2></div><ul class="projects">
     <li><button class="proj" data-open="instructable"><span class="thumb"><img src="img/instructable.jpg" alt=""></span><span><h3>Instructable<small>2026</small></h3><p>A camera coach that shows your next move, one step at a time.</p></span><span class="right"><span class="tags"><span>Hackathon</span><span>Team of 4</span></span><span class="go">Details →</span></span></button></li>
+    <li><button class="proj" data-open="rental"><span class="thumb dark"><img src="img/house-rental-er.jpg" alt=""></span><span><h3>House Rental System<small>2026</small></h3><p>The database behind an Airbnb-style booking site.</p></span><span class="right"><span class="tags"><span>Course project</span><span>Team of 6</span></span><span class="go">Details →</span></span></button></li>
     <li><button class="proj" data-open="builder"><span class="thumb dark">13/13</span><span><h3>Build the Builder<small>2026</small></h3><p>A program that builds a bank’s phone agent from its written rules.</p></span><span class="right"><span class="tags"><span>Operations</span><span>AI agents</span></span><span class="go">Details →</span></span></button></li>
     <li><button class="proj" data-open="yz50"><span class="thumb"><img src="img/yz50-chart.png" alt=""></span><span><h3>YZ50<small>2026</small></h3><p>Twelve weeks of building neural networks from scratch.</p></span><span class="right"><span class="tags"><span>Learning</span><span>12 weeks</span></span><span class="go">Details →</span></span></button></li>
     <li><button class="proj" data-open="fotomobil"><span class="thumb orange"><img src="img/fotomobil-thumb.jpg" alt=""></span><span><h3>Fotomobil<small>In progress</small></h3><p>Take a photo of a car and learn its make, model and year.</p></span><span class="right"><span class="tags"><span>Product</span><span>Solo</span></span><span class="go">Details →</span></span></button></li>
@@ -84,6 +86,17 @@
   <div class="body"><h4>How it works</h4><p>Google Vision first searches the web for similar photos. Claude then looks at the photo together with those hints and returns the car’s details. Every scan also feeds a trend list of the most scanned cars.</p>
   <h4>Status</h4><p>It works end to end. I haven’t released it yet and I’m finishing it now.</p></div>
   <div class="tags"><span>React Native</span><span>Expo</span><span>Claude</span><span>Google Vision</span><span>Supabase</span></div>
+</div></dialog>
+
+<dialog id="rental" aria-labelledby="t-rent"><div class="dl">
+  <button class="close" aria-label="Close">×</button>
+  <p class="meta">CS281 · Bilkent · Fall 2026</p><h3 id="t-rent">House Rental System</h3>
+  <p class="lede">The database for an Airbnb-style site, where owners list homes and guests search, save, book and review them. We designed it, built it and ran it live on demo day.</p>
+  <div class="media one"><img src="img/house-rental-er.jpg" width="936" height="650" alt="Our ER diagram for the house rental system"></div>
+  <div class="body"><h4>How it works</h4><p>Twelve linked tables in SQLite hold users, homes, amenities, wishlists, bookings, reviews and a day-by-day calendar for each home. When a booking goes through, a trigger marks its dates as taken, so nobody can book them twice. A small Python app on top lets you log in as a guest or as an owner.</p>
+  <h4>What it can do</h4><p>Owners sign up, list and edit their homes, block dates on a calendar and see how many bookings and how much revenue a home made in any period. Guests search by city, dates, price, guests, rating and amenities, save homes to wishlists, book them and review past stays from 1 to 5. The system refuses dates that are taken, a second review of the same stay, and a review of a stay that hasn’t happened yet.</p>
+  <h4>Team</h4><p>Melih Ege Doğan, Duru İrem Tahmaz, Ata Uğur, Ekin Baltacı, Duru Görür and me.</p></div>
+  <div class="tags"><span>SQL</span><span>SQLite</span><span>Python</span><span>ER design</span></div>
 </div></dialog>
 
 <dialog id="builder" aria-labelledby="t-btb"><div class="dl">
