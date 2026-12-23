@@ -99,6 +99,8 @@ dialog[open]{animation:pop .18s ease-out}
 .dl .lede{font-size:19px;margin-top:12px;max-width:58ch}
 .dl .media{display:grid;gap:12px;margin-top:24px;grid-template-columns:1.72fr 1fr}
 .dl .media img{border-radius:12px;width:100%;height:100%;object-fit:cover}
+.dl .media.shots{grid-template-columns:1fr}
+.dl .media.shots img{height:auto;object-fit:contain}
 .dl .one{grid-template-columns:1fr}
 .dl h4{font-size:15px;font-weight:600;margin-top:26px}
 .dl .body p{margin-top:12px;max-width:66ch}
